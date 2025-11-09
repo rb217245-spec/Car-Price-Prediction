@@ -1,0 +1,101 @@
+Car Name,Brand,Country of Origin,Body Type,Fuel Type,Transmission,Approx Price (USD),Year/Model
+Toyota Corolla,Toyota,Japan,Sedan,Petrol/Hybrid,Automatic/Manual,21000,2022
+Honda Civic,Honda,Japan,Sedan,Petrol/Hybrid,Automatic/Manual,24000,2022
+Hyundai Elantra,Hyundai,South Korea,Sedan,Petrol/Hybrid,Automatic,20000,2023
+Ford F-150,Ford,USA,Pickup,Petrol/Diesel,Automatic,35000,2023
+Chevrolet Silverado,Chevrolet,USA,Pickup,Petrol/Diesel,Automatic,36000,2023
+Tesla Model 3,Tesla,USA,Sedan,Electric,Automatic,42000,2024
+Tesla Model S,Tesla,USA,Sedan,Electric,Automatic,90000,2024
+BMW 3 Series,BMW,Germany,Sedan,Petrol/Hybrid,Automatic,42000,2023
+Mercedes-Benz C-Class,Mercedes-Benz,Germany,Sedan,Petrol/Hybrid,Automatic,43000,2023
+Audi A4,Audi,Germany,Sedan,Petrol/Hybrid,Automatic,40000,2023
+Volkswagen Golf,Volkswagen,Germany,Hatchback,Petrol/Hybrid,Manual/Automatic,25000,2022
+Porsche 911,Porsche,Germany,Sports,Petrol,Automatic,120000,2024
+Lamborghini Huracan,Lamborghini,Italy,Sports,Petrol,Automatic,210000,2023
+Ferrari F8,Ferrari,Italy,Sports,Petrol,Automatic,280000,2023
+Nissan Altima,Nissan,Japan,Sedan,Petrol,Automatic,24000,2022
+Nissan Leaf,Nissan,Japan,Hatchback,Electric,Automatic,27000,2023
+Kia Seltos,Kia,South Korea,SUV,Petrol/Hybrid,Automatic,23000,2023
+Kia Telluride,Kia,South Korea,SUV,Petrol,Automatic,34000,2023
+Hyundai Santa Fe,Hyundai,South Korea,SUV,Petrol/Hybrid,Automatic,32000,2023
+Mazda CX-5,Mazda,Japan,SUV,Petrol,Automatic,28000,2023
+Subaru Outback,Subaru,Japan,Wagon/SUV,Petrol,Automatic,29000,2023
+Toyota RAV4,Toyota,Japan,SUV,Petrol/Hybrid,Automatic,28000,2023
+Toyota Land Cruiser,Toyota,Japan,SUV,Petrol/Diesel,Automatic,85000,2023
+Land Rover Range Rover,Land Rover,UK,SUV,Petrol/Diesel/Hybrid,Automatic,92000,2023
+Jaguar F-Pace,Jaguar,UK,SUV,Petrol/Diesel,Automatic,52000,2023
+Volvo XC90,Volvo,Sweden,SUV,Petrol/Hybrid,Automatic,50000,2023
+Renault Clio,Renault,France,Hatchback,Petrol,Manual/Automatic,18000,2022
+Peugeot 208,Peugeot,France,Hatchback,Petrol/Electric,Manual/Automatic,19000,2022
+Citroen C3,Citroen,France,Hatchback,Petrol,Manual/Automatic,17000,2022
+Skoda Octavia,Skoda,Czech Republic,Sedan,Petrol/Diesel,Automatic,24000,2022
+Seat Leon,Seat,Spain,Hatchback,Petrol/Diesel,Manual/Automatic,23000,2022
+Fiat 500,Fiat,Italy,Hatchback,Petrol/Electric,Manual/Automatic,16000,2022
+Alfa Romeo Giulia,Alfa Romeo,Italy,Sedan,Petrol,Automatic,41000,2023
+Mitsubishi Outlander,Mitsubishi,Japan,SUV,Petrol/Hybrid,Automatic,30000,2023
+Suzuki Swift,Suzuki,Japan,Hatchback,Petrol,Manual/Automatic,15000,2022
+Maruti Suzuki Alto,Maruti Suzuki,India,Hatchback,Petrol,Manual/Automatic,5000,2021
+Tata Nexon,Tata,India,SUV,Petrol/Electric,Manual/Automatic,12000,2023
+Mahindra Thar,Mahindra,India,SUV,Petrol/Diesel,Manual/Automatic,15000,2023
+MG Hector,MG,China/UK,SUV,Petrol/Hybrid,Automatic,18000,2023
+BYD Atto 3,BYD,China,SUV,Electric,Automatic,25000,2024
+Geely Emgrand,Geely,China,Sedan,Petrol,Automatic,14000,2022
+Great Wall Haval H6,Haval,China,SUV,Petrol,Automatic,16000,2023
+Changan CS75,Changan,China,SUV,Petrol,Automatic,15000,2023
+Volvo S60,Volvo,Sweden,Sedan,Petrol/Hybrid,Automatic,36000,2023
+BMW X5,BMW,Germany,SUV,Petrol/Hybrid,Automatic,62000,2024
+Mercedes GLE,Mercedes-Benz,Germany,SUV,Petrol/Hybrid,Automatic,65000,2024
+Audi Q5,Audi,Germany,SUV,Petrol/Hybrid,Automatic,45000,2023
+Chevrolet Camaro,Chevrolet,USA,Sports,Petrol,Automatic/Manual,27000,2022
+Dodge Charger,Dodge,USA,Sedan,Petrol,Automatic,30000,2023
+Ram 1500,Ram,USA,Pickup,Petrol/Diesel,Automatic,42000,2023
+GMC Sierra,GMC,USA,Pickup,Petrol/Diesel,Automatic,40000,2023
+Ford Mustang,Ford,USA,Sports,Petrol,Manual/Automatic,30000,2023
+Lincoln Navigator,Lincoln,USA,SUV,Petrol,Automatic,76000,2023
+Cadillac Escalade,Cadillac,USA,SUV,Petrol,Automatic,75000,2023
+Honda Accord,Honda,Japan,Sedan,Petrol/Hybrid,Automatic,26000,2023
+Acura MDX,Acura,Japan/USA,SUV,Petrol/Hybrid,Automatic,47000,2023
+Infiniti Q50,Infiniti,Japan,Sedan,Petrol,Automatic,38000,2022
+Lexus RX,Lexus,Japan,SUV,Petrol/Hybrid,Automatic,45000,2023
+Lexus ES,Lexus,Japan,Sedan,Hybrid,Automatic,40000,2023
+Suzuki Vitara,Suzuki,Japan,SUV,Petrol,Manual/Automatic,18000,2022
+Renault Duster,Renault,France,SUV,Petrol/Diesel,Manual/Automatic,15000,2022
+Dacia Duster,Dacia,Romania,SUV,Petrol/Diesel,Manual/Automatic,12000,2022
+Opel Corsa,Opel,Germany,Hatchback,Petrol/Electric,Manual/Automatic,17000,2022
+Mini Cooper,Mini,UK/Germany,Hatchback,Petrol/Electric,Manual/Automatic,23000,2023
+Smart EQ ForTwo,Smart,Germany,City Car,Electric,Automatic,14000,2022
+Honda CR-V,Honda,Japan,SUV,Petrol/Hybrid,Automatic,30000,2023
+Toyota Prius,Toyota,Japan,Hatchback,Hybrid,Automatic,25000,2022
+Hyundai Ioniq 5,Hyundai,South Korea,SUV,Electric,Automatic,42000,2024
+Kia EV6,Kia,South Korea,SUV,Electric,Automatic,42000,2024
+Porsche Cayenne,Porsche,Germany,SUV,Petrol/Hybrid,Automatic,80000,2023
+Ferrari Roma,Ferrari,Italy,Sports,Petrol,Automatic,220000,2023
+McLaren 720S,McLaren,UK,Sports,Petrol,Automatic,300000,2023
+Aston Martin DB11,Aston Martin,UK,Sports,Petrol,Automatic,200000,2023
+Bugatti Chiron,Bugatti,France,Hypercar,Petrol,Automatic,3000000,2022
+Pagani Huayra,Pagani,Italy,Hypercar,Petrol,Automatic,2500000,2022
+Ram 2500,Ram,USA,Pickup,Diesel,Automatic,55000,2023
+Maserati Ghibli,Maserati,Italy,Sedan,Petrol/Hybrid,Automatic,75000,2023
+Alpine A110,Alpine,France,Sports,Petrol,Manual/Automatic,65000,2022
+Seat Arona,Seat,Spain,SUV,Petrol,Manual/Automatic,20000,2022
+Skoda Kodiaq,Skoda,Czech Republic,SUV,Petrol/Diesel,Automatic,35000,2023
+BMW iX,BMW,Germany,SUV,Electric,Automatic,84000,2024
+Mercedes EQS,Mercedes-Benz,Germany,Sedan,Electric,Automatic,110000,2024
+Lucid Air,Lucid,USA,Sedan,Electric,Automatic,78000,2024
+Rivian R1T,Rivian,USA,Pickup,Electric,Automatic,67000,2024
+Ford Ranger,Ford,USA,Pickup,Petrol/Diesel,Automatic/Manual,26000,2023
+Toyota Camry,Toyota,Japan,Sedan,Petrol/Hybrid,Automatic,26000,2023
+Chevrolet Bolt,Chevrolet,USA,Hatchback,Electric,Automatic,26000,2023
+Kia Carnival,Kia,South Korea,MPV,Petrol/Diesel,Automatic,35000,2023
+Toyota Innova Crysta,Toyota,Japan/India,MPV,Petrol/Diesel,Automatic/Manual,33000,2023
+Honda Odyssey,Honda,Japan/USA,MPV,Petrol,Automatic,32000,2023
+Toyota Hilux,Toyota,Japan,Pickup,Diesel/Petrol,Manual/Automatic,25000,2023
+Isuzu D-Max,Isuzu,Japan,Pickup,Diesel,Manual/Automatic,24000,2023
+Tata Tiago,Tata,India,Hatchback,Petrol,Manual/Automatic,7000,2022
+Renault Kwid,Renault,France,Hatchback,Petrol,Manual/Automatic,6000,2022
+BYD Han,BYD,China,Sedan,Electric,Automatic,32000,2024
+Polestar 2,Polestar,Sweden/China,Sedan,Electric,Automatic,48000,2024
+Sample Car Model 97,BrandX,Various,Sedan,Petrol,Manual/Automatic,29700,2023
+Sample Car Model 98,BrandX,Various,Sedan,Petrol,Manual/Automatic,29800,2024
+Sample Car Model 99,BrandX,Various,Sedan,Petrol,Manual/Automatic,29900,2022
+Sample Car Model 100,BrandX,Various,Sedan,Petrol,Manual/Automatic,30000,2023
